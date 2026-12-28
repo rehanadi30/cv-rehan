@@ -1,7 +1,7 @@
 <div align="center">
 
 # Rehan Adi Satrya
-Bandung, Indonesia | [email] | [phone] | [linkedin.com/in/rehan-adi](https://www.linkedin.com/in/rehan-adi/) | [github.com/rehanadi30](https://github.com/rehanadi30)
+Bandung, Indonesia | [linkedin.com/in/rehan-adi](https://www.linkedin.com/in/rehan-adi/) | [github.com/rehanadi30](https://github.com/rehanadi30)
 
 </div>
 
@@ -82,4 +82,4 @@ Software Engineer building backend services, APIs, and cloud infrastructure sinc
 
 * **Languages & Backend:** Java (Spring Boot), Python (FastAPI, Flask), Go, TypeScript/JavaScript (ReactJS, React Native, Angular), C++, SQL.
 * **Distributed Systems, Cloud & Security:** PostgreSQL, MySQL, Redis, Qdrant, AWS (SQS, API Gateway, S3, Elastic Beanstalk), GCP, Cloudflare Workers, OKD, Jenkins, Fortify, SonarQube.
-* **Certifications & Recognition:** Microsoft Certified: AZ-900, AI-900 | IELTS Overall: 7.0 | [Portfolio](https://drive.google.com/file/d/1HQf0a7suc9J_o6X6et-uQTtM91Ip_rog/view?usp=sharing)
+* **Certifications & Recognition:** Microsoft Certified: AZ-900, AI-900 | IELTS Overall: 7.0 | [Portfolio](Portfolio%20Rehan.md)
