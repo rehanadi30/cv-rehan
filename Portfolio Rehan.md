@@ -44,7 +44,7 @@ Before that, I worked with SLB, Infosys Solusi Terpadu, the Nusantara Capital Au
 
 ### RehanQUI
 
-**Creator & Developer · 2026**
+**Creator & Developer · 2026** · [rehanqui.rehanadi.com](https://rehanqui.rehanadi.com)
 
 A study workspace for quantum computing. It puts a circuit composer, live visualisers, a PDF library, a notebook, and an AI tutor in one window. There is a full desktop and web app, and a public edition that runs entirely in the browser.
 

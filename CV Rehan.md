@@ -50,7 +50,7 @@ Software Engineer building backend services, APIs, and cloud infrastructure sinc
 
 ### SELECTED PROJECTS
 
-**RehanQUI** · **Creator & Developer** <span style="float:right;">2026</span>
+**RehanQUI** · **Creator & Developer** · [rehanqui.rehanadi.com](https://rehanqui.rehanadi.com) <span style="float:right;">2026</span>
 * Built a quantum computing study workspace with an in-browser simulator for up to 20 qubits, live visualisers, 11 graded course modules, and an AI tutor that cites its sources (TypeScript, Next.js, Tauri, FastAPI, Qiskit).
 
 **Social Pong** · **Creator & Developer** <span style="float:right;">2026</span>
