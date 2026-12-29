@@ -1,7 +1,7 @@
 <div align="center">
 
 # Rehan Adi Satrya
-Bandung, Indonesia | [linkedin.com/in/rehan-adi](https://www.linkedin.com/in/rehan-adi/) | [github.com/rehanadi30](https://github.com/rehanadi30)
+Bandung, Indonesia | [rehanadi.com](https://rehanadi.com) | [linkedin.com/in/rehan-adi](https://www.linkedin.com/in/rehan-adi/) | [github.com/rehanadi30](https://github.com/rehanadi30)
 
 </div>
 
@@ -40,6 +40,12 @@ Software Engineer building backend services, APIs, and cloud infrastructure sinc
 * Built 5+ modules for the retention team and shipped releases for web, Android, and iOS.
 * Cut operational costs by **50%** by replacing inefficient backend modules.
 * Tech: Java Spring Boot, ReactJS, Flutter, Redis, Azure, Jenkins.
+
+**Shopee** <span style="float:right;">Indonesia</span>  
+*Junior Engineer, Quality Assurance · Payments* <span style="float:right;">*Mar 2022 – Jun 2022*</span>
+* Tested ShopeePay and ShopeePayLater with product managers and developers, covering backend services and Android devices.
+* Wrote 5+ test strategies for security, performance, reliability, and compatibility.
+* Worked with teams across Southeast Asia, in English.
 
 **Accenture** <span style="float:right;">Jakarta, Indonesia</span>  
 *Business and Integration Arch Intern · Technology Consulting* <span style="float:right;">*May 2021 – Dec 2021*</span>

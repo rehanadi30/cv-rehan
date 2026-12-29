@@ -4,7 +4,7 @@
 
 **Software Engineer · Backend, Cloud & Security**
 
-Bandung, Indonesia | [linkedin.com/in/rehan-adi](https://www.linkedin.com/in/rehan-adi/) | [github.com/rehanadi30](https://github.com/rehanadi30)
+Bandung, Indonesia | [rehanadi.com](https://rehanadi.com) | [linkedin.com/in/rehan-adi](https://www.linkedin.com/in/rehan-adi/) | [github.com/rehanadi30](https://github.com/rehanadi30)
 
 </div>
 
@@ -12,12 +12,12 @@ I build backend services, web platforms, and mobile apps and have worked across 
 
 Before that, I worked with SLB, Infosys Solusi Terpadu, the Nusantara Capital Authority (IKN), Segari, and Accenture.
 
-| | |
-|---|---|
-| **Backend** | Java (Spring Boot), Python (FastAPI, Flask), Node.js, Go |
-| **Web & Mobile** | TypeScript, React, Next.js, Angular, React Native, Android (Java), Flutter |
-| **Data & Cloud** | PostgreSQL, MySQL, Redis, Qdrant, AWS, GCP, Cloudflare |
-| **Security** | OAuth/OIDC, JWT, SonarQube, Fortify, Splunk, penetration testing |
+<table>
+  <tr><td><b>Backend</b></td><td>Java (Spring Boot), Python (FastAPI, Flask), Node.js, Go</td></tr>
+  <tr><td><b>Web &amp; Mobile</b></td><td>TypeScript, React, Next.js, Angular, React Native, Android (Java), Flutter</td></tr>
+  <tr><td><b>Data &amp; Cloud</b></td><td>PostgreSQL, MySQL, Redis, Qdrant, AWS, GCP, Cloudflare</td></tr>
+  <tr><td><b>Security</b></td><td>OAuth/OIDC, JWT, SonarQube, Fortify, Splunk, penetration testing</td></tr>
+</table>
 
 > Some work is described without screenshots or client names because of NDAs. I am happy to share more on LinkedIn.
 
