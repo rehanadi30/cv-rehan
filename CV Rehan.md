@@ -13,7 +13,7 @@ Software Engineer building backend services, APIs, and cloud infrastructure sinc
 
 **The Software Practice** <span style="float:right;">Singapore (Remote)</span>  
 *Software Engineer · Government Agency Infrastructure* <span style="float:right;">*Feb 2026 – Present*</span>
-* Built **OAuth/OIDC authentication integrations** and modular backend services in Java Spring Boot for a government agency.
+* Handle several backend modules in Java Spring Boot for a government agency, including modules related to **Singpass and Corppass**.
 * Run continuous security testing with Fortify and SonarQube, fixing critical vulnerabilities within 24 hours and high-severity issues within 7 days.
 * Manage AWS infrastructure and deployments, including MySQL, Redis, API Gateway, load balancing, and SQS.
 
