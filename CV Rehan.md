@@ -56,17 +56,18 @@ Software Engineer building backend services, APIs, and cloud infrastructure sinc
 
 ### SELECTED PROJECTS
 
-**RehanQUI** · **Creator & Developer** · [rehanqui.rehanadi.com](https://rehanqui.rehanadi.com) <span style="float:right;">2026</span>
-* Built a quantum computing study workspace with an in-browser simulator for up to 20 qubits, live visualisers, 11 graded course modules, and an AI tutor that cites its sources (TypeScript, Next.js, Tauri, FastAPI, Qiskit).
+**RehanQUI** · **Creator & Developer** · [rehanqui.rehanadi.com](https://rehanqui.rehanadi.com) · [Case study](https://rehanadi.com/rehanqui) <span style="float:right;">2026</span>
+* Built a quantum computing study workspace with a simulator I wrote from scratch, handling up to 20 qubits in the browser and 29 on the desktop with NVIDIA CUDA.
+* Added live visualisers, 11 graded course modules, and an AI tutor that cites its sources (TypeScript, Next.js, Tauri, FastAPI, Qiskit).
 
 **Social Pong** · **Creator & Developer** <span style="float:right;">2026</span>
 * Built a real-time multiplayer 3D table tennis game for web, Windows, and Android, with ranked matches and phones as motion-controlled rackets (Three.js, Node.js, WebSocket, Redis, Docker).
 
+**Bloomly** · **Full Stack Mobile Developer · Team project** <span style="float:right;">2026</span>
+* Built campaigns, donation pages, project timelines, and community posts for a crowdfunding app, and added app translation (React Native, Expo, TypeScript, Convex, Redis).
+
 **Spectre** · **Creator & Developer** <span style="float:right;">2026</span>
 * Built a RAG-based personal assistant on Telegram, powered by Hermes Agent (Cloudflare Workers, Qdrant, PostgreSQL, Redis, DeepSeek).
-
-**Artcert** · **Full Stack & Cloud Architect** <span style="float:right;">2025</span>
-* Built a registry that gives artists proof of ownership for digital art (Java Spring Boot, ReactJS, PostgreSQL, Redis, AWS S3, Elastic Beanstalk).
 
 ---
 
